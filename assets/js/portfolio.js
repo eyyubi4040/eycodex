@@ -25,7 +25,7 @@ const portfolioProjects = [
   {
     id: 'ghm-dis',
     category: 'beauty corporate',
-    title: 'Dt. Gözde Hilal Morkoyunlu Diş Kliniği',
+    title: 'Dt. Gülşen Hira Mirza Diş Kliniği',
     domain: 'ghmdis.eycodex.com',
     liveUrl: 'https://ghmdis.eycodex.com/',
     summaryTr: 'Ağız ve diş sağlığı kliniği için lüks modern tasarım, online randevu talep sistemi ve yerel SEO odaklı kurumsal web platformu.',
@@ -37,8 +37,8 @@ const portfolioProjects = [
     locationEn: 'Kirsehir, Turkey',
     tags: ['ghmdis.eycodex.com', 'Ağız ve Diş Sağlığı', 'Online Randevu', 'Yerel SEO'],
     metric: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> %100 Memnuniyet & Randevu',
-    fullDescTr: 'Dt. Gözde Hilal Morkoyunlu Diş Kliniği için tasarlanan modern ve lüks web platformu; hastaların tedavi süreçlerini inceleyebildiği, online randevu oluşturabildiği ve hekime doğrudan ulaşabildiği üst düzey bir kullanıcı deneyimi sunar.',
-    fullDescEn: 'Bespoke modern dental clinic web architecture engineered for Dt. Gozde Hilal Morkoyunlu, featuring comprehensive treatment showcases, instant appointment requests, and patient-first UX.',
+    fullDescTr: 'Dt. Gülşen Hira Mirza Diş Kliniği için tasarlanan modern ve lüks web platformu; hastaların tedavi süreçlerini inceleyebildiği, online randevu oluşturabildiği ve hekime doğrudan ulaşabildiği üst düzey bir kullanıcı deneyimi sunar.',
+    fullDescEn: 'Bespoke modern dental clinic web architecture engineered for Dt. Gulsen Hira Mirza, featuring comprehensive treatment showcases, instant appointment requests, and patient-first UX.',
     tech: 'Semantic HTML5, CSS3 Glassmorphism, Appointment Engine, Schema.org MedicalClinic'
   },
   {
