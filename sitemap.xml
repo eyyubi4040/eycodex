@@ -4,7 +4,7 @@
   <!-- Ana Sayfa (Home) -->
   <url>
     <loc>https://eycodex.com/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/?lang=tr" />
@@ -79,5 +79,103 @@
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/iletisim?lang=tr" />
     <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/iletisim?lang=en" />
+  </url>
+
+  <!-- Türkiye & Global Sektörel Web Tasarım Sayfaları -->
+  <url>
+    <loc>https://eycodex.com/oto-kurtarici-web-sitesi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/oto-kurtarici-web-sitesi?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/oto-kurtarici-web-sitesi?lang=en" />
+  </url>
+  <url>
+    <loc>https://eycodex.com/dis-klinigi-web-sitesi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/dis-klinigi-web-sitesi?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/dis-klinigi-web-sitesi?lang=en" />
+  </url>
+  <url>
+    <loc>https://eycodex.com/surucu-kursu-web-sitesi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/surucu-kursu-web-sitesi?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/surucu-kursu-web-sitesi?lang=en" />
+  </url>
+  <url>
+    <loc>https://eycodex.com/taksi-web-sitesi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/taksi-web-sitesi?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/taksi-web-sitesi?lang=en" />
+  </url>
+  <url>
+    <loc>https://eycodex.com/cilingir-web-sitesi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/cilingir-web-sitesi?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/cilingir-web-sitesi?lang=en" />
+  </url>
+  <url>
+    <loc>https://eycodex.com/oto-servis-web-sitesi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/oto-servis-web-sitesi?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/oto-servis-web-sitesi?lang=en" />
+  </url>
+  <url>
+    <loc>https://eycodex.com/guzellik-merkezi-web-sitesi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/guzellik-merkezi-web-sitesi?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/guzellik-merkezi-web-sitesi?lang=en" />
+  </url>
+  <url>
+    <loc>https://eycodex.com/insaat-web-sitesi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/insaat-web-sitesi?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/insaat-web-sitesi?lang=en" />
+  </url>
+  <url>
+    <loc>https://eycodex.com/nakliyat-lojistik-web-sitesi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/nakliyat-lojistik-web-sitesi?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/nakliyat-lojistik-web-sitesi?lang=en" />
+  </url>
+  <url>
+    <loc>https://eycodex.com/teknik-servis-web-sitesi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/teknik-servis-web-sitesi?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/teknik-servis-web-sitesi?lang=en" />
+  </url>
+  <url>
+    <loc>https://eycodex.com/diyetisyen-web-sitesi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/diyetisyen-web-sitesi?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/diyetisyen-web-sitesi?lang=en" />
+  </url>
+  <url>
+    <loc>https://eycodex.com/online-egitim-web-sitesi</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/online-egitim-web-sitesi?lang=tr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/online-egitim-web-sitesi?lang=en" />
   </url>
 </urlset>
