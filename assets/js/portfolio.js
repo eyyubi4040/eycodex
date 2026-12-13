@@ -80,6 +80,25 @@ const portfolioProjects = [
     tech: 'Semantic HTML5, CSS3 Glassmorphism, Distance Inquiries, Schema.org MovingCompany'
   },
   {
+    id: 'deveci-nakliyat',
+    category: 'corporate automotive',
+    title: 'Kırşehir Deveci Nakliyat & Asansörlü Taşımacılık',
+    domain: 'kirsehirdevecinakliyat.com',
+    liveUrl: 'https://kirsehirdevecinakliyat.com/',
+    summaryTr: 'Kırşehir Merkez ve 81 ile 3 kat patpat ambalajlı, dış cephe mobil asansörlü, marangozlu ve sigortalı evden eve & ofis nakliyat platformu.',
+    summaryEn: 'Full-service residential and office moving platform operating across Kirsehir and all 81 provinces with exterior lift systems, triple-layer packaging, and insured transport.',
+    img: 'assets/images/projects/deveci-preview.webp',
+    mobileImg: 'assets/images/projects/deveci-mobil.webp',
+    logo: 'assets/images/projects/deveci-logo.webp',
+    locationTr: 'Kırşehir & 81 İl',
+    locationEn: 'Kirsehir & 81 Provinces',
+    tags: ['kirsehirdevecinakliyat.com', 'Evden Eve Nakliyat', 'Asansörlü Taşıma', '81 İl Lojistik'],
+    metric: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg> 1.800+ Tamamlanan Taşıma',
+    fullDescTr: 'Kırşehir Deveci Nakliyat için özel olarak geliştirilen modern ve yüksek hızlı web platformu; Kırşehir Merkez, ilçeler ve 81 il genelinde dış cephe asansörlü taşıma, 3 kat ambalajlama ve marangozlu kurulum hizmetlerini tek tıkla WhatsApp ve arama dönüşümüne bağlar.',
+    fullDescEn: 'High-speed modern web platform engineered for Kirsehir Deveci Nakliyat, showcasing exterior lift relocation, triple-layer protection, and carpentry setup across 81 provinces with instant WhatsApp and click-to-call conversion flows.',
+    tech: 'React 19, TypeScript, Tailwind CSS, Framer Motion, Bun Server, Local SEO Schema'
+  },
+  {
     id: 'erm-auto',
     category: 'automotive',
     title: 'ERM Garage Özel Servis & Ekspertiz',
