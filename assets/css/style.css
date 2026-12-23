@@ -4571,8 +4571,23 @@ select.form-control option {
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.22);
 }
 
-#ataturkMemorialBanner .celebration-banner-img {
+#newYearBanner,
+.new-year-top-bar {
+  background-color: #091626;
+  border-bottom: 1px solid rgba(245, 214, 138, 0.28);
+  box-shadow: 0 4px 25px rgba(9, 22, 38, 0.72);
+}
+
+#ataturkMemorialBanner .celebration-banner-img,
+#newYearBanner .celebration-banner-img {
   image-rendering: -webkit-optimize-contrast;
+}
+
+.celebration-img-wrapper picture {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .celebration-img-wrapper {
