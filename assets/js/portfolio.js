@@ -44,6 +44,26 @@ const portfolioProjects = [
     tech: 'React 19, TypeScript, Tailwind CSS, Framer Motion, Bun Server, GCS Admin CMS'
   },
   {
+    id: 'sigorta-acentesi',
+    slug: 'sigorta-acentesi',
+    category: 'corporate apps',
+    title: 'EyCodeX Sigorta Acentesi — Çoklu Teklif & Poliçe Portalı',
+    domain: 'sigorta.eycodex.com',
+    liveUrl: 'https://sigorta.eycodex.com/',
+    summaryTr: '25+ lider sigorta şirketinden Kasko, Trafik, Konut, DASK, Tamamlayıcı Sağlık, İş Yeri ve TARSİM tekliflerini dakikalar içinde karşılaştıran, 7/24 hasar destekli yeni nesil sigorta platformu.',
+    summaryEn: 'Next-generation insurance brokerage platform comparing quotes across 25+ insurers for Auto, Health, Home, DASK, Commercial, and TARSIM policies with 24/7 claim support.',
+    img: 'assets/images/projects/sigorta-preview.webp',
+    mobileImg: 'assets/images/projects/sigorta-mobil.webp',
+    logo: 'assets/images/projects/sigorta-logo.webp',
+    locationTr: 'Türkiye Geneli',
+    locationEn: 'Nationwide Turkey',
+    tags: ['sigorta.eycodex.com', '25+ Sigorta Şirketi', 'Kasko & Trafik & TSS', 'Hızlı Teklif'],
+    metric: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> 25+ Şirket Anlık Kıyaslama',
+    fullDescTr: 'EyCodeX Sigorta Acentesi için React 19, TypeScript, Framer Motion ve Bun sunucu altyapısıyla geliştirilen kurumsal sigorta portalı; 6 ana sigorta branşında 60 saniyede hızlı teklif sihirbazı, tarafsız poliçe karşılaştırma vitrini, 7/24 hasar destek akışı ve bulut tabanlı yönetim paneli sunar.',
+    fullDescEn: 'Corporate InsurTech brokerage platform built with React 19, TypeScript, Framer Motion, and Bun server featuring a 60-second multi-branch quote wizard, transparent policy comparisons, and 24/7 claim assistance.',
+    tech: 'React 19, TypeScript, Tailwind CSS, Framer Motion, Bun Server, GCS Admin CMS'
+  },
+  {
     id: 'ghm-dis',
     slug: 'ghm-dis-klinigi',
     category: 'beauty corporate',

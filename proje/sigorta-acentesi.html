@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#04060d" />
+
+  <title>EyCodeX Sigorta Acentesi Web Platformu | Proje Vitrini — EYCODEX</title>
+  <meta name="description" content="sigorta.eycodex.com için EYCODEX tarafından geliştirilen 25+ sigorta şirketi karşılaştırma vitrini, 60 saniyede hızlı teklif formu ve 7/24 hasar destek platformu." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://eycodex.com/proje/sigorta-acentesi" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://eycodex.com/proje/sigorta-acentesi" />
+  <meta property="og:title" content="EyCodeX Sigorta Acentesi Web Platformu | Proje Vitrini — EYCODEX" />
+  <meta property="og:description" content="sigorta.eycodex.com için EYCODEX tarafından geliştirilen 25+ sigorta şirketi karşılaştırma vitrini, 60 saniyede hızlı teklif formu ve 7/24 hasar destek platformu." />
+  <meta property="og:image" content="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4" />
+  <meta property="og:site_name" content="EYCODEX Digital Agency" />
+  <meta property="og:locale" content="tr_TR" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="EyCodeX Sigorta Acentesi Web Platformu | Proje Vitrini — EYCODEX" />
+  <meta name="twitter:description" content="sigorta.eycodex.com için EYCODEX tarafından geliştirilen 25+ sigorta şirketi karşılaştırma vitrini, 60 saniyede hızlı teklif formu ve 7/24 hasar destek platformu." />
+  <meta name="twitter:image" content="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4" />
+
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/images/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="/assets/css/style.css?v=7.1" />
+  <link rel="stylesheet" href="/assets/css/case-study.css?v=2.0" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CreativeWork",
+        "name": "EyCodeX Sigorta Acentesi Web Tasarım Projesi",
+        "description": "sigorta.eycodex.com için EYCODEX tarafından geliştirilen 25+ sigorta şirketi karşılaştırma vitrini, 60 saniyede hızlı teklif formu ve 7/24 hasar destek platformu.",
+        "url": "https://eycodex.com/proje/sigorta-acentesi",
+        "image": "https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4",
+        "creator": {
+          "@type": "Organization",
+          "name": "EYCODEX Digital Agency",
+          "url": "https://eycodex.com/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://eycodex.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Portföy", "item": "https://eycodex.com/#portfolio" },
+          { "@type": "ListItem", "position": 3, "name": "EyCodeX Sigorta Acentesi", "item": "https://eycodex.com/proje/sigorta-acentesi" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="cs-progress-bar" id="csProgressBar"></div>
+
+  <!-- Dynamic Interactive Particle Canvas Background -->
+  <div class="bg-canvas-container">
+    <canvas id="bg-canvas"></canvas>
+  </div>
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- 29 Ekim Cumhuriyet Bayramı Kutlama Barı -->
+  <aside id="republicDayBanner" class="celebration-top-bar" role="region" aria-label="29 Ekim Cumhuriyet Bayramı" style="display: none;">
+    <div class="celebration-img-wrapper">
+      <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/images/cumhuriyet-bayrami.png" alt="29 Ekim Cumhuriyet Bayramı Kutlu Olsun" class="celebration-banner-img" />
+    </div>
+  </aside>
+
+  <!-- 10 Kasım Atatürk'ü Anma Barı -->
+  <aside id="ataturkMemorialBanner" class="celebration-top-bar memorial-top-bar" role="region" aria-label="10 Kasım Atatürk'ü Anma" style="display: none;">
+    <div class="celebration-img-wrapper">
+      <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/images/10-kasim-ataturk.png" alt="10 Kasım Gazi Mustafa Kemal Atatürk'ü Saygı, Minnet ve Özlemle Anıyoruz" class="celebration-banner-img" />
+    </div>
+  </aside>
+
+  <!-- 24 Kasım Öğretmenler Günü Kutlama Barı -->
+  <aside id="teachersDayBanner" class="celebration-top-bar teachers-day-top-bar" role="region" aria-label="24 Kasım Öğretmenler Günü Kutlaması" style="display: none;">
+    <div class="celebration-img-wrapper">
+      <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/images/ogretmenler-gunu.jpeg" alt="24 Kasım Öğretmenler Günü Kutlu Olsun" class="celebration-banner-img" fetchpriority="high" />
+    </div>
+  </aside>
+
+  <!-- Yeni Yıl Kutlama Barı (Her Yıl Otomatik 30 Aralık - 2 Ocak) -->
+  <aside id="newYearBanner" class="celebration-top-bar new-year-top-bar" role="region" aria-label="Yeni Yıl Kutlaması" style="display: none;">
+    <div class="celebration-img-wrapper">
+      <picture>
+        <source srcset="https://storage.googleapis.com/eycodex/eycodex-main/assets/images/yeni-yil.webp" type="image/webp" />
+        <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/images/yeni-yil.png" alt="Yeni Yılınız Kutlu Olsun - Sağlık, Huzur ve Mutluluk Dolu Bir Yıl Dileriz" class="celebration-banner-img" width="1940" height="180" fetchpriority="high" />
+      </picture>
+    </div>
+  </aside>
+
+  <!-- Header / Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <nav class="nav-inner" aria-label="Main Navigation">
+        <a href="/" class="brand-logo" id="header-logo-link" aria-label="EYCODEX Home">
+          <img src="/assets/images/eycodexlogo.webp" alt="EYCODEX Logo" class="brand-logo-img" />
+        </a>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="/" class="nav-link" data-i18n="nav_home">Ana Sayfa</a></li>
+          <li class="nav-item-dropdown">
+            <a href="/#services" class="nav-link nav-dropdown-toggle">
+              <span data-i18n="nav_services">Hizmetler</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li class="nav-dropdown-item"><a href="/web-tasarim" class="nav-dropdown-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span data-i18n="svc_1_title">Özel Web Tasarım & UI/UX</span></a></li>
+              <li class="nav-dropdown-item"><a href="/kurumsal-web-sitesi" class="nav-dropdown-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18"/><path d="M9 21V9"/></svg><span data-i18n="svc_2_title">Kurumsal Web Siteleri</span></a></li>
+              <li class="nav-dropdown-item"><a href="/e-ticaret-yazilimi" class="nav-dropdown-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg><span data-i18n="svc_3_title">E-Ticaret & Küresel Ödeme</span></a></li>
+              <li class="nav-dropdown-item"><a href="/web-yazilim-saas" class="nav-dropdown-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/></svg><span data-i18n="svc_4_title">Web Uygulamaları & SaaS</span></a></li>
+              <li class="nav-dropdown-item"><a href="/seo-optimizasyonu" class="nav-dropdown-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span data-i18n="svc_5_title">Global & Teknik SEO</span></a></li>
+            </ul>
+          </li>
+          <li><a href="/hakkimizda" class="nav-link" data-i18n="nav_about">Hakkımızda</a></li>
+          <li><a href="/#skills" class="nav-link" data-i18n="nav_skills">Yetenekler</a></li>
+          <li><a href="/#portfolio" class="nav-link active" data-i18n="nav_portfolio">Portföy</a></li>
+          <li><a href="/#why-us" class="nav-link" data-i18n="nav_why_us">Neden Biz?</a></li>
+          <li><a href="/iletisim" class="nav-link" data-i18n="nav_contact">İletişim</a></li>
+          <li class="mobile-menu-cta">
+            <a href="/iletisim" class="btn btn-primary" data-i18n="nav_cta">Hızlı Teklif Al</a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="/iletisim" class="btn btn-primary btn-sm header-cta-btn" id="nav-cta-btn" data-i18n="nav_cta">Hızlı Teklif Al</a>
+          <button class="mobile-toggle" id="mobile-toggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false">
+            <span class="hamburger-bar" style="display:block;width:22px;height:2.5px;background:#00f2fe;border-radius:2px;margin:2px 0;"></span>
+            <span class="hamburger-bar" style="display:block;width:22px;height:2.5px;background:#00f2fe;border-radius:2px;margin:2px 0;"></span>
+            <span class="hamburger-bar" style="display:block;width:22px;height:2.5px;background:#00f2fe;border-radius:2px;margin:2px 0;"></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cs-main">
+    <!-- ACT 1: EDITORIAL HERO -->
+    <section class="cs-hero">
+      <div class="container">
+        <div class="cs-topbar">
+          <a href="/#portfolio" class="cs-back-pill">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Tüm Projelere Dön</span>
+          </a>
+          <a href="https://sigorta.eycodex.com/" target="_blank" rel="noopener noreferrer" class="cs-live-pill">
+            <span class="cs-live-dot"></span>
+            <span>Canlı Siteyi Aç (sigorta.eycodex.com)</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+
+        <div class="cs-hero-grid">
+          <div>
+            <span class="cs-kicker"><i class="fa-solid fa-shield-halved"></i> InsurTech &amp; Sigorta • Özel Yazılım Vaka Sunumu</span>
+            <h1 class="cs-title">Sigorta Acentesi<br /><span>25+ Şirket Çoklu Teklif &amp; Poliçe Portalı</span></h1>
+            <p class="cs-lead">25+ lider sigorta şirketinden Kasko, Trafik, Konut, DASK, Tamamlayıcı Sağlık, İş Yeri ve TARSİM tekliflerini dakikalar içinde karşılaştıran; 60 saniyede hızlı teklif sihirbazı ve 7/24 hasar destek akışı sunan yeni nesil sigorta portalı.</p>
+          </div>
+          <div class="cs-hero-mark" aria-hidden="true">
+            <div class="cs-mark-shape">
+              <i class="fa-solid fa-umbrella"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="cs-meta-strip">
+          <div class="cs-meta-cell">
+            <span class="cs-meta-label">Müşteri</span>
+            <span class="cs-meta-value">EyCodeX Sigorta Acentesi</span>
+          </div>
+          <div class="cs-meta-cell">
+            <span class="cs-meta-label">Sektör</span>
+            <span class="cs-meta-value">Sigorta • InsurTech &amp; Aracılık Hizmetleri</span>
+          </div>
+          <div class="cs-meta-cell">
+            <span class="cs-meta-label">Hizmetler</span>
+            <span class="cs-meta-value">InsurTech UI/UX, React 19 Yazılım &amp; Admin CMS</span>
+          </div>
+          <div class="cs-meta-cell">
+            <span class="cs-meta-label">Yıl</span>
+            <span class="cs-meta-value">2026</span>
+          </div>
+        </div>
+
+        <div class="cs-tags-row">
+          <span class="cs-tag-pill">sigorta.eycodex.com</span><span class="cs-tag-pill">25+ Sigorta Şirketi</span><span class="cs-tag-pill">Kasko &amp; TSS &amp; DASK</span><span class="cs-tag-pill">60 Sn Teklif Sihirbazı</span><span class="cs-tag-pill">7/24 Hasar Desteği</span><span class="cs-tag-pill">React 19 &amp; Bun</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 2: HERO 3D PHOTOREALISTIC MACBOOK PRO — CLOSED -> HAND LIFT OPEN -> VIDEO FLOW -->
+    <section class="cs-stage-section cs-reveal">
+      <div class="container">
+        <div class="cs-studio-stage" id="csMacbookStage">
+          <div class="cs-stage-glow" aria-hidden="true"></div>
+
+          <div class="cs-stage-toolbar">
+            <div class="cs-win-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <a href="https://sigorta.eycodex.com/" target="_blank" rel="noopener noreferrer" class="cs-url-bar" title="Canlı Siteyi Aç">
+              <i class="fa-solid fa-lock"></i> https://sigorta.eycodex.com
+            </a>
+            <div class="cs-bar-controls">
+              <button type="button" class="cs-video-toggle" id="csReplayOpen" aria-label="Kapağı Tekrar Aç">
+                <i class="fa-solid fa-rotate-left"></i><span>Tekrar Aç</span>
+              </button>
+              <button type="button" class="cs-video-toggle" id="csHeroToggle" aria-label="Videoyu Duraklat veya Oynat">
+                <i class="fa-solid fa-pause"></i><span>Duraklat</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="cs-macbook-3d" id="csMacbook3D">
+            <!-- Hand Touch-Lift Gesture Indicator at MacBook Front Lip -->
+            <div class="cs-lid-touch-cue" id="csTouchCue" aria-hidden="true">
+              <div class="cs-touch-hand-ring">
+                <i class="fa-solid fa-hand-pointer"></i>
+              </div>
+            </div>
+
+            <!-- 3D Hinged Photorealistic MacBook Pro Lid -->
+            <div class="cs-macbook-hinge" id="csMacbookHinge">
+              <div class="cs-macbook-shell-back" aria-hidden="true">
+                <div class="cs-shell-emblem"><i class="fa-solid fa-umbrella"></i></div>
+              </div>
+              <div class="cs-macbook-lid">
+                <div class="cs-macbook-viewport">
+                  <div class="cs-screen-boot-flash" aria-hidden="true"></div>
+                  <video id="csHeroVideo" loop muted playsinline preload="auto" poster="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4">
+                    <source src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-desktop.mp4?v=4" type="video/mp4">
+                  </video>
+                </div>
+                <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/images/macbook-pro-lid.webp?v=1" onerror="this.onerror=null;this.src='/assets/images/macbook-pro-lid.webp?v=1';" alt="" class="cs-macbook-lid-frame" width="914" height="518" fetchpriority="high" aria-hidden="true" />
+              </div>
+            </div>
+
+            <!-- Real Photorealistic Space Black Aluminum Unibody Base -->
+            <div class="cs-macbook-base-real" aria-hidden="true">
+              <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/images/macbook-pro-base.webp?v=1" onerror="this.onerror=null;this.src='/assets/images/macbook-pro-base.webp?v=1';" alt="" class="cs-macbook-base-img" width="914" height="40" fetchpriority="high" />
+            </div>
+          </div>
+
+          <div class="cs-stage-caption">
+            <span class="cs-motion-chip"><i class="fa-solid fa-clapperboard"></i> 3D Kapak Açılışı &bull; Gerçek Canlı Arayüz Akışı</span>
+            <span>Tekrar izlemek için <strong>"Tekrar Aç"</strong> butonuna tıklayın</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 3: STORY SPLIT & KPI STRIP -->
+    <section class="cs-story-section cs-reveal">
+      <div class="container">
+        <div class="cs-story-grid">
+          <div class="cs-dot-matrix-card" aria-hidden="true">
+            <div class="cs-dot-matrix">
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+            </div>
+            <span class="cs-motion-chip"><i class="fa-solid fa-sparkles"></i> Butik Tasarım &amp; Mühendislik</span>
+          </div>
+
+          <div class="cs-story-content">
+            <h2>Küçük yazılar yerine şeffaf karşılaştırma ve gerçek muhatap güveni sunan sigorta mimarisi.</h2>
+            <p>Sigorta poliçesi satın alırken değil hasar anında değerini gösterir. EyCodeX Sigorta Acentesi için karmaşık sigorta terimlerinden arındırılmış, 6 ana branşta tek ekrandan hızlı teklif alınabilen ve 25+ lider sigorta şirketinin şeffaf biçimde kıyaslandığı üst düzey bir InsurTech arayüzü geliştirdik.</p><p>React 19, Framer Motion ve Google Cloud Storage tabanlı yönetim paneli ile branş içerikleri, teklif talepleri ve kampanyalar anlık yönetilebilirken; müşteriler kaza veya hasar anında çağrı merkezinde beklemeden tek tıkla kendi temsilcisine ulaşabiliyor.</p>
+
+            <div class="cs-kpi-strip">
+              
+              <div class="cs-kpi-card">
+                <span class="cs-kpi-num">25+</span>
+                <span class="cs-kpi-label">Anlaşmalı Lider Sigorta Şirketi</span>
+              </div>
+              <div class="cs-kpi-card">
+                <span class="cs-kpi-num">60 Sn</span>
+                <span class="cs-kpi-label">6 Branşta Hızlı Teklif Sihirbazı</span>
+              </div>
+              <div class="cs-kpi-card">
+                <span class="cs-kpi-num">7/24</span>
+                <span class="cs-kpi-label">Birebir Temsilci &amp; Hasar Desteği</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 4: DUAL DEVICE STAGE (3D IPHONE + DESKTOP HIGHLIGHT) -->
+    <section class="cs-devices-section cs-reveal">
+      <div class="container">
+        <div class="cs-dual-grid">
+          <div class="cs-device-panel">
+            <span class="cs-panel-label"><i class="fa-solid fa-mobile-screen-button"></i> Mobil Deneyim &bull; Canlı Akış</span>
+            <div class="cs-iphone-stage">
+              <div class="cs-iphone-frame">
+                <div class="cs-iphone-notch"></div>
+                <div class="cs-iphone-screen">
+                  <video autoplay loop muted playsinline preload="metadata" poster="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-mobile-poster.webp?v=4">
+                    <source src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-mobile.mp4?v=4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+            </div>
+            <p class="cs-panel-note">Yolda, hasar anında veya vade yenilemesinde mobilden bağlanan müşteriler için 60 saniyede plaka/bilgi ile teklif isteme ve tek tıkla 7/24 hasar hattı.</p>
+          </div>
+
+          <div class="cs-device-panel">
+            <span class="cs-panel-label"><i class="fa-solid fa-desktop"></i> Masaüstü Mimari &amp; Detay</span>
+            <div class="cs-desktop-card-stage">
+              <div class="cs-floating-shot">
+                <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s2.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi masaüstü bölüm detayı" width="720" height="450" loading="lazy" decoding="async" />
+              </div>
+              <div class="cs-floating-shot" style="transform: perspective(1200px) rotateY(4deg) rotateX(2deg);">
+                <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s4.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi interaktif ekran detayı" width="720" height="450" loading="lazy" decoding="async" />
+              </div>
+            </div>
+            <p class="cs-panel-note">Zümrüt-obsidian kurumsal palet, 25+ partner logo şeridi, interaktif çoklu branş teklif barı ve şeffaf karşılaştırma tablolarıyla yüksek güven otoritesi kuruldu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 5: DIAGONAL 3D MULTI-COLUMN SCROLLING SHOWCASE -->
+    <section class="cs-diagonal-section cs-reveal">
+      <div class="container">
+        <div class="cs-section-head">
+          <div>
+            <span class="cs-kicker"><i class="fa-solid fa-layer-group"></i> Canlı Arayüz Galerisi</span>
+            <h2>Deneyimden bazı ekranlar.</h2>
+          </div>
+          <p>Sitenin tüm bölümlerini çapraz 3D akışta keşfedin; incelemek için imleci üzerine getirerek akışı duraklatabilirsiniz.</p>
+        </div>
+
+        <div class="cs-diagonal-stage">
+          <div class="cs-diagonal-rotator">
+            
+    <div class="cs-diag-col cs-diag-col--up">
+      <div class="cs-diag-track">
+        
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s1.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 1" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s3.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 2" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s5.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 3" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s1.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 4" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s3.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 5" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s5.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 6" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+      </div>
+    </div>
+            
+    <div class="cs-diag-col cs-diag-col--down">
+      <div class="cs-diag-track">
+        
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s2.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 1" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s4.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 2" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s6.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 3" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s2.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 4" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s4.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 5" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s6.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 6" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+      </div>
+    </div>
+            
+    <div class="cs-diag-col cs-diag-col--up">
+      <div class="cs-diag-track">
+        
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s4.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 1" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s1.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 2" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s6.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 3" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s4.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 4" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s1.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 5" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+          <div class="cs-diag-shot">
+            <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-s6.webp?v=4" onerror="this.onerror=null;this.src='https://storage.googleapis.com/eycodex/eycodex-main/assets/showcase/sigorta-acentesi-poster.webp?v=4';" alt="EyCodeX Sigorta Acentesi ekran görünümü 6" width="720" height="450" loading="lazy" decoding="async" />
+          </div>
+      </div>
+    </div>
+          </div>
+          <div class="cs-diag-hint">
+            <i class="fa-solid fa-hand-pointer"></i>
+            <span>Duraklatmak için üzerine gelin</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 6: DELIVERABLES, CTA & NEXT PROJECT -->
+    <section class="cs-deliverables-section cs-reveal">
+      <div class="container">
+        <div class="cs-section-head">
+          <div>
+            <span class="cs-kicker"><i class="fa-solid fa-wand-magic-sparkles"></i> Proje Kapsamı</span>
+            <h2>Projede neler yaptık?</h2>
+          </div>
+        </div>
+
+        <div class="cs-deliverables-grid" style="margin-bottom: 56px;">
+          
+          <div class="cs-deliv-card">
+            <div class="cs-deliv-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>6 Branşlı 60 Saniye Teklif Sihirbazı</h3>
+            <p>Kasko, Trafik, Konut &amp; DASK, Tamamlayıcı Sağlık, İş Yeri ve TARSİM için branşa özel akıllı talep formu.</p>
+          </div>
+          <div class="cs-deliv-card">
+            <div class="cs-deliv-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+            <h3>Tarafsız Çoklu Şirket Kıyaslama Vitrini</h3>
+            <p>25+ lider sigorta şirketinden Ekonomik, Önerilen Denge ve Tam Koruma senaryolarını şeffafça sergileyen yapı.</p>
+          </div>
+          <div class="cs-deliv-card">
+            <div class="cs-deliv-icon"><i class="fa-solid fa-headset"></i></div>
+            <h3>7/24 Hasar &amp; WhatsApp Destek Akışı</h3>
+            <p>Kaza ve hasar anında sürücüyü veya mülk sahibini saniyeler içinde acente temsilcisine bağlayan canlı destek altyapısı.</p>
+          </div>
+          <div class="cs-deliv-card">
+            <div class="cs-deliv-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+            <h3>React 19, Bun &amp; Bulut Yönetim Paneli</h3>
+            <p>Hızlı sayfa açılışı, akıcı Framer Motion geçişleri ve Google Cloud Storage tabanlı sunucusuz yönetim CMS'i.</p>
+          </div>
+        </div>
+
+        <div class="cs-cta-box">
+          <div class="cs-cta-left">
+            <div class="cs-cta-copy">
+              <h2>Markanız için de böyle bir vitrin hazırlayalım</h2>
+              <p>Ödemeden önce 24 saat içinde işletmenize özel canlı demo yayını hazırlıyoruz. Beğenirseniz birlikte yayına alıyoruz.</p>
+            </div>
+            <div class="cs-cta-actions">
+              <a href="https://wa.me/905427170040?text=Merhaba%20EYCODEX%2C%20Sigorta%20Acentesi%20animasyonlu%20proje%20vitrinini%20inceledim.%20Sigorta%20acentem%20i%C3%A7in%20%C3%A7oklu%20teklif%20formlu%20modern%20bir%20web%20sitesi%20yapt%C4%B1rmak%20istiyorum." target="_blank" rel="noopener noreferrer" class="cs-btn-wa">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Ücretsiz Demo İsteyin</span>
+              </a>
+              <a href="https://sigorta.eycodex.com/" target="_blank" rel="noopener noreferrer" class="cs-btn-outline">
+                <span>Canlı Siteyi Aç</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+
+          <a href="https://sigorta.eycodex.com/" target="_blank" rel="noopener noreferrer" class="cs-cta-brand-card" title="EyCodeX Sigorta Acentesi Canlı Siteyi Aç">
+            <div class="cs-cta-logo-stage cs-cta-logo-stage--dark">
+              <img src="/assets/images/projects/sigorta-logo.webp" onerror="this.onerror=null;this.src='/assets/images/projects/sigorta-logo.webp';" alt="EyCodeX Sigorta Acentesi Logosu" decoding="async" />
+            </div>
+            <span class="cs-cta-brand-meta">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>sigorta.eycodex.com &bull; Canlı Referans</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="cs-next-grid">
+          <a href="/#portfolio" class="cs-nav-card">
+            <div>
+              <span class="cs-nav-card-label"><i class="fa-solid fa-grip"></i> Tüm Portföy</span>
+              <span class="cs-nav-card-title">&larr; Tüm Projelerimizi Gör</span>
+            </div>
+            <i class="fa-solid fa-arrow-left" style="font-size: 1.25rem; color: #a78bfa;"></i>
+          </a>
+
+          <a href="/proje/ghm-dis-klinigi" class="cs-nav-card">
+            <div>
+              <span class="cs-nav-card-label">Sonraki Animasyonlu Vitrin &rarr;</span>
+              <span class="cs-nav-card-title">Dt. Gülşen Hira Mirza</span>
+            </div>
+            <div class="cs-nav-card-thumb">
+              <img src="https://storage.googleapis.com/eycodex/kirsehir-web-design-fullstack/img/showcase/ghm-dis-klinigi-poster.webp?v=3" alt="Dt. Gülşen Hira Mirza" loading="lazy" />
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="/" class="brand-logo" style="margin-bottom: 1rem;" aria-label="EYCODEX Home">
+            <img src="/assets/images/eycodexlogo.webp" alt="EYCODEX" class="brand-logo-img" style="height: 48px;" />
+          </a>
+          <p class="footer-bio">
+            Geleceğin dijital dünyasını bugünden kodluyoruz. Türkiye ve dünya genelindeki markalara yüksek performanslı web siteleri ve özel yazılımlar üretiyoruz.
+          </p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/eycodexcom/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.facebook.com/eycodex" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://wa.me/905427170040" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z m.01 16.67c-1.52 0-3.01-.4-4.31-1.16l-.31-.18-3.2.84.85-3.12-.2-.32c-.84-1.34-1.28-2.89-1.28-4.49 0-4.63 3.77-8.4 8.4-8.4 2.25 0 4.36.88 5.95 2.47 1.59 1.59 2.46 3.7 2.46 5.95 0 4.63-3.77 8.41-8.4 8.41z m4.6-6.28c-.25-.13-1.49-.74-1.72-.82-.23-.09-.4-.13-.57.13-.17.25-.66.82-.81.99-.15.17-.3.19-.55.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.41-1.75-.15-.25-.02-.39.11-.51.11-.11.25-.29.38-.44.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.13-.57-1.37-.78-1.88-.2-.5-.41-.43-.57-.44h-.48c-.17 0-.45.06-.68.32-.23.25-.89.87-.89 2.12 0 1.25.91 2.46 1.04 2.63.13.17 1.8 2.75 4.36 3.86.61.26 1.09.42 1.46.54.61.2 1.17.17 1.61.1.49-.07 1.49-.61 1.7-1.2.21-.59.21-1.1.15-1.2-.06-.11-.23-.17-.48-.3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Hızlı Bağlantılar</h4>
+          <ul class="footer-links-list">
+            <li><a href="/" class="footer-link">Ana Sayfa</a></li>
+            <li><a href="/hakkimizda" class="footer-link">Hakkımızda</a></li>
+            <li><a href="/#portfolio" class="footer-link">Portföy</a></li>
+            <li><a href="/#why-us" class="footer-link">Neden Biz?</a></li>
+            <li><a href="/iletisim" class="footer-link">İletişim &amp; Teklif</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Hizmetlerimiz</h4>
+          <ul class="footer-links-list">
+            <li><a href="/web-tasarim" class="footer-link">Özel Web Tasarım</a></li>
+            <li><a href="/kurumsal-web-sitesi" class="footer-link">Kurumsal Web Siteleri</a></li>
+            <li><a href="/e-ticaret-yazilimi" class="footer-link">E-Ticaret Çözümleri</a></li>
+            <li><a href="/web-yazilim-saas" class="footer-link">Web Uygulamaları &amp; SaaS</a></li>
+            <li><a href="/seo-optimizasyonu" class="footer-link">Global &amp; Teknik SEO</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">İletişim</h4>
+          <ul class="footer-links-list">
+            <li class="footer-link-with-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--cyan)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Türkiye &amp; Global</span>
+            </li>
+            <li class="footer-link-with-icon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="var(--cyan)"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z m.01 16.67c-1.52 0-3.01-.4-4.31-1.16l-.31-.18-3.2.84.85-3.12-.2-.32c-.84-1.34-1.28-2.89-1.28-4.49 0-4.63 3.77-8.4 8.4-8.4 2.25 0 4.36.88 5.95 2.47 1.59 1.59 2.46 3.7 2.46 5.95 0 4.63-3.77 8.41-8.4 8.41z m4.6-6.28c-.25-.13-1.49-.74-1.72-.82-.23-.09-.4-.13-.57.13-.17.25-.66.82-.81.99-.15.17-.3.19-.55.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.41-1.75-.15-.25-.02-.39.11-.51.11-.11.25-.29.38-.44.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.13-.57-1.37-.78-1.88-.2-.5-.41-.43-.57-.44h-.48c-.17 0-.45.06-.68.32-.23.25-.89.87-.89 2.12 0 1.25.91 2.46 1.04 2.63.13.17 1.8 2.75 4.36 3.86.61.26 1.09.42 1.46.54.61.2 1.17.17 1.61.1.49-.07 1.49-.61 1.7-1.2.21-.59.21-1.1.15-1.2-.06-.11-.23-.17-.48-.3z"/></svg>
+              <span><a href="https://wa.me/905427170040" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">+90 542 717 00 40</a></span>
+            </li>
+            <li class="footer-link-with-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--cyan)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span><a href="mailto:destek@eycodex.com" style="color: inherit; text-decoration: none;">destek@eycodex.com</a></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; <span id="current-year">2026</span> <strong style="color: #fff;">EYCODEX</strong>. Tüm Hakları Saklıdır.
+        </div>
+        <div class="footer-legal-links">
+          <a href="/#portfolio" class="legal-btn" style="text-decoration: none;">Portföy</a>
+          <a href="/iletisim" class="legal-btn" style="text-decoration: none;">İletişim</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Actions -->
+  <div class="floating-actions">
+    <div class="float-whatsapp-group">
+      <a href="https://wa.me/905427170040?text=Merhaba%20EYCODEX%2C%20Sigorta%20Acentesi%20animasyonlu%20proje%20vitrinini%20inceledim.%20Sigorta%20acentem%20i%C3%A7in%20%C3%A7oklu%20teklif%20formlu%20modern%20bir%20web%20sitesi%20yapt%C4%B1rmak%20istiyorum." target="_blank" rel="noopener noreferrer" class="float-whatsapp-badge" aria-label="Canlı Destek" id="float-whatsapp-badge">
+        <span class="float-badge-pulse">
+          <span class="pulse-radar"></span>
+          <span class="pulse-center"></span>
+        </span>
+        <div class="float-badge-content">
+          <span class="float-badge-title">Canlı Destek</span>
+          <span class="float-badge-sub">Çevrimiçi &bull; Anında Yanıt</span>
+        </div>
+        <div class="float-badge-arrow">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </a>
+      <a href="https://wa.me/905427170040?text=Merhaba%20EYCODEX%2C%20Sigorta%20Acentesi%20animasyonlu%20proje%20vitrinini%20inceledim.%20Sigorta%20acentem%20i%C3%A7in%20%C3%A7oklu%20teklif%20formlu%20modern%20bir%20web%20sitesi%20yapt%C4%B1rmak%20istiyorum." target="_blank" rel="noopener noreferrer" class="float-whatsapp" aria-label="WhatsApp İletişim" id="float-whatsapp-btn">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z m.01 16.67c-1.52 0-3.01-.4-4.31-1.16l-.31-.18-3.2.84.85-3.12-.2-.32c-.84-1.34-1.28-2.89-1.28-4.49 0-4.63 3.77-8.4 8.4-8.4 2.25 0 4.36.88 5.95 2.47 1.59 1.59 2.46 3.7 2.46 5.95 0 4.63-3.77 8.41-8.4 8.41z m4.6-6.28c-.25-.13-1.49-.74-1.72-.82-.23-.09-.4-.13-.57.13-.17.25-.66.82-.81.99-.15.17-.3.19-.55.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.41-1.75-.15-.25-.02-.39.11-.51.11-.11.25-.29.38-.44.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.13-.57-1.37-.78-1.88-.2-.5-.41-.43-.57-.44h-.48c-.17 0-.45.06-.68.32-.23.25-.89.87-.89 2.12 0 1.25.91 2.46 1.04 2.63.13.17 1.8 2.75 4.36 3.86.61.26 1.09.42 1.46.54.61.2 1.17.17 1.61.1.49-.07 1.49-.61 1.7-1.2.21-.59.21-1.1.15-1.2-.06-.11-.23-.17-.48-.3z"/></svg>
+      </a>
+    </div>
+    <button class="back-to-top" id="back-to-top" aria-label="Yukarı Çık">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+  </div>
+
+  <script src="/assets/js/main.js?v=7.0"></script>
+  <script>
+  (function () {
+    // 1. Scroll progress bar
+    var bar = document.getElementById('csProgressBar');
+    function updateBar() {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      if (bar && h > 0) bar.style.width = Math.min(100, (window.scrollY / h) * 100) + '%';
+    }
+    window.addEventListener('scroll', updateBar, { passive: true });
+    updateBar();
+
+    // 2. Smooth scroll reveal with instant safety fallback
+    var reveals = document.querySelectorAll('.cs-reveal');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+      reveals.forEach(function (el) { io.observe(el); });
+    } else {
+      reveals.forEach(function (el) { el.classList.add('is-visible'); });
+    }
+    setTimeout(function () {
+      reveals.forEach(function (el) { el.classList.add('is-visible'); });
+    }, 1200);
+
+    // 3. 3D MacBook Closed -> Hand Lift Open -> Screen Wake-Up -> Video Flow
+    var stage = document.getElementById('csMacbookStage');
+    var mac = document.getElementById('csMacbook3D');
+    var vid = document.getElementById('csHeroVideo');
+    var btn = document.getElementById('csHeroToggle');
+    var replayBtn = document.getElementById('csReplayOpen');
+    var hasOpened = false;
+
+    function runOpenSequence(initialDelay, snapClosed) {
+      if (!stage) return;
+      stage.classList.remove('is-lifting', 'is-opening', 'is-open');
+      if (snapClosed) stage.classList.add('is-snap-closed');
+      if (vid) {
+        try { vid.pause(); vid.currentTime = 0; } catch (e) {}
+      }
+      void stage.offsetWidth;
+      if (snapClosed) {
+        setTimeout(function () {
+          stage.classList.remove('is-snap-closed');
+          void stage.offsetWidth;
+        }, 40);
+      }
+
+      setTimeout(function () {
+        stage.classList.add('is-lifting');
+        setTimeout(function () {
+          stage.classList.add('is-opening', 'is-open');
+        }, 280);
+        setTimeout(function () {
+          if (vid) {
+            var p = vid.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+          if (btn) btn.innerHTML = '<i class="fa-solid fa-pause"></i><span>Duraklat</span>';
+        }, 1050);
+      }, initialDelay);
+    }
+
+    if (stage) {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        stage.classList.add('is-open');
+        if (vid) vid.play().catch(function () {});
+      } else if ('IntersectionObserver' in window) {
+        var macIo = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting && !hasOpened) {
+              hasOpened = true;
+              runOpenSequence(650, false);
+              macIo.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.3 });
+        macIo.observe(stage);
+        setTimeout(function () {
+          if (!hasOpened) {
+            hasOpened = true;
+            runOpenSequence(450, false);
+          }
+        }, 2600);
+      } else {
+        runOpenSequence(450, false);
+      }
+    }
+
+    if (replayBtn) {
+      replayBtn.addEventListener('click', function () {
+        hasOpened = true;
+        runOpenSequence(650, true);
+      });
+    }
+
+    // Mouse-reactive 3D tilt once open
+    if (stage && mac && window.matchMedia('(pointer: fine)').matches) {
+      stage.addEventListener('mousemove', function (e) {
+        if (!stage.classList.contains('is-open')) return;
+        var r = stage.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        mac.style.transform = 'rotateX(' + (4 - y * 7).toFixed(2) + 'deg) rotateY(' + (-2 + x * 9).toFixed(2) + 'deg)';
+      });
+      stage.addEventListener('mouseleave', function () {
+        mac.style.transform = 'rotateX(4deg) rotateY(-2deg)';
+      });
+    }
+
+    // 4. Play/Pause toggle for Hero Video
+    if (vid && btn) {
+      btn.addEventListener('click', function () {
+        if (vid.paused) {
+          vid.play();
+          btn.innerHTML = '<i class="fa-solid fa-pause"></i><span>Duraklat</span>';
+        } else {
+          vid.pause();
+          btn.innerHTML = '<i class="fa-solid fa-play"></i><span>Oynat</span>';
+        }
+      });
+    }
+  })();
+  </script>
+</body>
+</html>
