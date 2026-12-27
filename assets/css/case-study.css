@@ -271,7 +271,7 @@ body.has-top-banner .cs-main {
 .cs-studio-stage {
     position: relative;
     border-radius: 28px;
-    padding: 64px 40px 44px;
+    padding: 36px 40px 44px;
     background:
         radial-gradient(circle at 50% 0%, rgba(139, 92, 246, 0.24), transparent 56%),
         radial-gradient(circle at 85% 90%, rgba(6, 182, 212, 0.16), transparent 52%),
@@ -280,6 +280,23 @@ body.has-top-banner .cs-main {
     box-shadow: 0 32px 80px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.12);
     overflow: hidden;
     perspective: 2000px;
+}
+
+.cs-stage-toolbar {
+    position: relative;
+    z-index: 6;
+    max-width: 1020px;
+    margin: 0 auto 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: rgba(12, 16, 30, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
 }
 
 .cs-studio-stage::before {
@@ -316,18 +333,20 @@ body.has-top-banner .cs-main {
 }
 
 .cs-macbook-3d {
-    max-width: 940px;
+    max-width: 1020px;
     margin: 0 auto;
     position: relative;
-    perspective: 1500px;
+    perspective: 1800px;
     perspective-origin: 50% 62%;
     transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
     will-change: transform;
 }
 
-/* 3D Lid Assembly — Starts Folded Flat Closed (-88deg) & Lifts Smoothly to Upright (0deg) */
+/* 3D Lid Assembly — Real Space Black MacBook Pro Lid Folded Closed (-88deg) -> Opens Smoothly to 0deg */
 .cs-macbook-hinge {
     position: relative;
+    width: 100%;
+    aspect-ratio: 914 / 518;
     transform-style: preserve-3d;
     transform-origin: 50% 100%;
     transform: rotateX(-88deg);
@@ -351,14 +370,17 @@ body.has-top-banner .cs-main {
     transform: rotateX(0deg);
 }
 
-/* Back of Lid (Visible while MacBook is closed — Space-Black Aluminum Shell) */
+/* Back of Lid (Visible while MacBook is closed — Matches Exact Physical Lid Width) */
 .cs-macbook-shell-back {
     position: absolute;
-    inset: 0;
-    border-radius: 20px 20px 6px 6px;
+    left: 9.52%;
+    width: 80.96%;
+    top: 0.8%;
+    bottom: 0;
+    border-radius: 22px 22px 4px 4px;
     background:
-        linear-gradient(135deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.02) 38%, rgba(139, 92, 246, 0.08) 100%),
-        linear-gradient(180deg, #252a3a 0%, #151824 55%, #0e1018 100%);
+        linear-gradient(135deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.02) 38%, rgba(139, 92, 246, 0.08) 100%),
+        linear-gradient(180deg, #282d3e 0%, #161925 55%, #0e1018 100%);
     border: 1px solid rgba(255, 255, 255, 0.18);
     transform: rotateX(180deg) translateZ(2px);
     backface-visibility: hidden;
@@ -387,24 +409,26 @@ body.has-top-banner .cs-main {
     transform: scaleY(-1);
 }
 
-/* Front of Lid (Bezel + Live Video Screen) */
+/* Front of Lid: Real Photorealistic MacBook Pro Aluminum Bezel & Notch Overlaid on Live Video */
 .cs-macbook-lid {
     position: relative;
-    border-radius: 20px 20px 6px 6px;
-    padding: 12px 12px 14px;
-    background: linear-gradient(145deg, #272b3b 0%, #12141e 100%);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    box-shadow: 0 28px 65px rgba(0, 0, 0, 0.65), 0 0 50px rgba(139, 92, 246, 0.16);
+    width: 100%;
+    height: 100%;
     backface-visibility: hidden;
     -webkit-backface-visibility: hidden;
+    filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.55));
 }
 
-.cs-macbook-camera-bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 10px 10px;
-    gap: 10px;
+.cs-macbook-lid-frame {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
 }
 
 .cs-win-dots {
@@ -424,14 +448,21 @@ body.has-top-banner .cs-main {
 
 .cs-url-bar {
     font-size: 0.78rem;
-    color: #94a3b8;
+    color: #cbd5e1;
     background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    padding: 4px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    padding: 5px 16px;
     border-radius: 999px;
     display: inline-flex;
     align-items: center;
     gap: 6px;
+    text-decoration: none;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.cs-url-bar:hover {
+    border-color: rgba(139, 92, 246, 0.5);
+    color: #fff;
 }
 
 .cs-url-bar i {
@@ -450,9 +481,9 @@ body.has-top-banner .cs-main {
     border: 1px solid rgba(255, 255, 255, 0.12);
     color: #e2e8f0;
     border-radius: 999px;
-    height: 28px;
-    padding: 0 12px;
-    font-size: 0.74rem;
+    height: 30px;
+    padding: 0 13px;
+    font-size: 0.75rem;
     font-weight: 600;
     cursor: pointer;
     display: inline-flex;
@@ -466,19 +497,24 @@ body.has-top-banner .cs-main {
     border-color: rgba(139, 92, 246, 0.5);
 }
 
+/* Exact Measured Screen Cutout Coordinates inside 914x518 Photorealistic MacBook Pro Lid */
 .cs-macbook-viewport {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 16 / 10;
-    border-radius: 10px;
+    position: absolute;
+    left: 10.7221%;
+    top: 3.0888%;
+    width: 78.5558%;
+    height: 91.6988%;
+    border-radius: 10px 10px 2px 2px;
     overflow: hidden;
     background: #04050a;
+    z-index: 1;
 }
 
 .cs-macbook-viewport video {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: top center;
     display: block;
     opacity: 0;
     filter: brightness(0.15) blur(4px);
@@ -559,61 +595,22 @@ body.has-top-banner .cs-main {
     100% { transform: translate(-50%, -340px) scale(0.7); opacity: 0; }
 }
 
-/* Realistic 3D Space-Black Keyboard Deck + Hinge Shadow */
-.cs-macbook-deck {
+/* Real Photorealistic Space Black Aluminum Unibody Base */
+.cs-macbook-base-real {
     position: relative;
-    width: 106%;
-    margin-left: -3%;
-    height: 36px;
-    background:
-        radial-gradient(ellipse at 50% 0%, rgba(139, 92, 246, 0.32), transparent 72%),
-        linear-gradient(180deg, #1b1f2e 0%, #2a3042 48%, #151824 100%);
-    clip-path: polygon(3% 0%, 97% 0%, 100% 100%, 0% 100%);
-    border-top: 1px solid rgba(255, 255, 255, 0.14);
-    z-index: 2;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-}
-
-.cs-macbook-deck::before {
-    content: '';
-    width: 72%;
-    height: 16px;
-    border-radius: 4px;
-    background: repeating-linear-gradient(
-        90deg,
-        rgba(8, 10, 18, 0.72) 0px,
-        rgba(8, 10, 18, 0.72) 22px,
-        rgba(255, 255, 255, 0.04) 22px,
-        rgba(255, 255, 255, 0.04) 26px
-    );
-    opacity: 0.85;
-}
-
-.cs-macbook-base {
-    height: 16px;
-    width: 106%;
-    margin-left: -3%;
-    background: linear-gradient(180deg, #434b63 0%, #1c2030 58%, #0d0f18 100%);
-    border-radius: 2px 2px 16px 16px;
-    position: relative;
-    box-shadow: 0 26px 55px rgba(0, 0, 0, 0.8);
+    width: 100%;
+    margin-top: -1px;
     z-index: 4;
+    pointer-events: none;
+    user-select: none;
 }
 
-.cs-macbook-base::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 112px;
-    height: 6px;
-    background: #10131e;
-    border-radius: 0 0 8px 8px;
-    box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.14);
+.cs-macbook-base-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 26px 40px rgba(0, 0, 0, 0.82));
+    -webkit-user-drag: none;
 }
 
 .cs-stage-caption {
@@ -1338,17 +1335,17 @@ body.has-top-banner .cs-main {
     }
 
     .cs-studio-stage {
-        padding: 24px 16px 24px;
+        padding: 20px 14px 24px;
         border-radius: 22px;
+    }
+
+    .cs-stage-toolbar {
+        margin-bottom: 16px;
+        padding: 8px 12px;
     }
 
     .cs-macbook-3d {
         transform: none;
-    }
-
-    .cs-macbook-lid {
-        padding: 8px;
-        border-radius: 14px 14px 4px 4px;
     }
 
     .cs-url-bar {

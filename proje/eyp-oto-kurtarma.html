@@ -31,8 +31,8 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-  <link rel="stylesheet" href="/assets/css/style.css?v=7.0" />
-  <link rel="stylesheet" href="/assets/css/case-study.css?v=1.0" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=7.1" />
+  <link rel="stylesheet" href="/assets/css/case-study.css?v=2.0" />
 
   <script type="application/ld+json">
   {
@@ -202,11 +202,26 @@
       </div>
     </section>
 
-    <!-- ACT 2: HERO 3D MACBOOK — CLOSED -> HAND LIFT OPEN -> VIDEO FLOW -->
+    <!-- ACT 2: HERO 3D PHOTOREALISTIC MACBOOK PRO — CLOSED -> HAND LIFT OPEN -> VIDEO FLOW -->
     <section class="cs-stage-section cs-reveal">
       <div class="container">
         <div class="cs-studio-stage" id="csMacbookStage">
           <div class="cs-stage-glow" aria-hidden="true"></div>
+
+          <div class="cs-stage-toolbar">
+            <div class="cs-win-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <a href="https://kurtarici.eycodex.com/" target="_blank" rel="noopener noreferrer" class="cs-url-bar" title="Canlı Siteyi Aç">
+              <i class="fa-solid fa-lock"></i> https://kurtarici.eycodex.com
+            </a>
+            <div class="cs-bar-controls">
+              <button type="button" class="cs-video-toggle" id="csReplayOpen" aria-label="Kapağı Tekrar Aç">
+                <i class="fa-solid fa-rotate-left"></i><span>Tekrar Aç</span>
+              </button>
+              <button type="button" class="cs-video-toggle" id="csHeroToggle" aria-label="Videoyu Duraklat veya Oynat">
+                <i class="fa-solid fa-pause"></i><span>Duraklat</span>
+              </button>
+            </div>
+          </div>
 
           <div class="cs-macbook-3d" id="csMacbook3D">
             <!-- Hand Touch-Lift Gesture Indicator at MacBook Front Lip -->
@@ -216,35 +231,26 @@
               </div>
             </div>
 
-            <!-- 3D Hinged MacBook Lid (Closed Aluminum Back -> Opens to Live Screen) -->
+            <!-- 3D Hinged Photorealistic MacBook Pro Lid -->
             <div class="cs-macbook-hinge" id="csMacbookHinge">
               <div class="cs-macbook-shell-back" aria-hidden="true">
                 <div class="cs-shell-emblem"><i class="fa-solid fa-car-on"></i></div>
               </div>
               <div class="cs-macbook-lid">
-                <div class="cs-macbook-camera-bar">
-                  <div class="cs-win-dots"><span></span><span></span><span></span></div>
-                  <div class="cs-url-bar"><i class="fa-solid fa-lock"></i> https://kurtarici.eycodex.com</div>
-                  <div class="cs-bar-controls">
-                    <button type="button" class="cs-video-toggle" id="csReplayOpen" aria-label="Kapağı Tekrar Aç">
-                      <i class="fa-solid fa-rotate-left"></i><span>Tekrar Aç</span>
-                    </button>
-                    <button type="button" class="cs-video-toggle" id="csHeroToggle" aria-label="Videoyu Duraklat veya Oynat">
-                      <i class="fa-solid fa-pause"></i><span>Duraklat</span>
-                    </button>
-                  </div>
-                </div>
                 <div class="cs-macbook-viewport">
                   <div class="cs-screen-boot-flash" aria-hidden="true"></div>
                   <video id="csHeroVideo" loop muted playsinline preload="auto" poster="https://storage.googleapis.com/eycodex/kirsehir-web-design-fullstack/img/showcase/eyp-oto-kurtarma-poster.webp?v=3">
                     <source src="https://storage.googleapis.com/eycodex/kirsehir-web-design-fullstack/img/showcase/eyp-oto-kurtarma-desktop.mp4?v=3" type="video/mp4">
                   </video>
                 </div>
+                <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/images/macbook-pro-lid.webp?v=1" onerror="this.onerror=null;this.src='/assets/images/macbook-pro-lid.webp?v=1';" alt="" class="cs-macbook-lid-frame" width="914" height="518" fetchpriority="high" aria-hidden="true" />
               </div>
             </div>
 
-            <div class="cs-macbook-deck" aria-hidden="true"></div>
-            <div class="cs-macbook-base"></div>
+            <!-- Real Photorealistic Space Black Aluminum Unibody Base -->
+            <div class="cs-macbook-base-real" aria-hidden="true">
+              <img src="https://storage.googleapis.com/eycodex/eycodex-main/assets/images/macbook-pro-base.webp?v=1" onerror="this.onerror=null;this.src='/assets/images/macbook-pro-base.webp?v=1';" alt="" class="cs-macbook-base-img" width="914" height="40" fetchpriority="high" />
+            </div>
           </div>
 
           <div class="cs-stage-caption">
