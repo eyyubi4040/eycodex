@@ -178,4 +178,66 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://eycodex.com/online-egitim-web-sitesi?lang=tr" />
     <xhtml:link rel="alternate" hreflang="en" href="https://eycodex.com/online-egitim-web-sitesi?lang=en" />
   </url>
+
+  <!-- Animasyonlu Proje Vitrinleri (Case Studies) -->
+  <url>
+    <loc>https://eycodex.com/proje/serap-hair-design</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eycodex.com/proje/ghm-dis-klinigi</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eycodex.com/proje/eyp-oto-kurtarma</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eycodex.com/proje/karaca-lux-tasimacilik</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eycodex.com/proje/kirsehir-deveci-nakliyat</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eycodex.com/proje/erm-auto-service</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eycodex.com/proje/hanimeli-guzellik-merkezi</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eycodex.com/proje/uzmandil</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eycodex.com/proje/seda-beslenme-merkezi</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eycodex.com/proje/tunc-teknik-servis</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>

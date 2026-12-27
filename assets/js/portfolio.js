@@ -5,6 +5,7 @@
 const portfolioProjects = [
   {
     id: 'serap-hair',
+    slug: 'serap-hair-design',
     category: 'beauty global',
     title: 'Serap Hair Design Studio .de',
     domain: 'seraphairdesignstudio.de',
@@ -24,6 +25,7 @@ const portfolioProjects = [
   },
   {
     id: 'ghm-dis',
+    slug: 'ghm-dis-klinigi',
     category: 'beauty corporate',
     title: 'Dt. Gülşen Hira Mirza Diş Kliniği',
     domain: 'ghmdis.eycodex.com',
@@ -43,6 +45,7 @@ const portfolioProjects = [
   },
   {
     id: 'kurtarici-eyp',
+    slug: 'eyp-oto-kurtarma',
     category: 'automotive corporate',
     title: 'EYP Oto Kurtarma & Acil Yol Yardım',
     domain: 'kurtarici.eycodex.com',
@@ -62,6 +65,7 @@ const portfolioProjects = [
   },
   {
     id: 'karaca-lux',
+    slug: 'karaca-lux-tasimacilik',
     category: 'corporate automotive',
     title: 'Karaca Lux Taşımacılık & Lojistik',
     domain: 'karacalux.com',
@@ -81,6 +85,7 @@ const portfolioProjects = [
   },
   {
     id: 'deveci-nakliyat',
+    slug: 'kirsehir-deveci-nakliyat',
     category: 'corporate automotive',
     title: 'Kırşehir Deveci Nakliyat & Asansörlü Taşımacılık',
     domain: 'kirsehirdevecinakliyat.com',
@@ -100,6 +105,7 @@ const portfolioProjects = [
   },
   {
     id: 'erm-auto',
+    slug: 'erm-auto-service',
     category: 'automotive',
     title: 'ERM Garage Özel Servis & Ekspertiz',
     domain: 'ermgarage.com',
@@ -119,6 +125,7 @@ const portfolioProjects = [
   },
   {
     id: 'hanimeli',
+    slug: 'hanimeli-guzellik-merkezi',
     category: 'beauty',
     title: 'Hanımeli Güzellik Merkezi',
     domain: 'hanimeliguzellikmerkezi.com',
@@ -138,6 +145,7 @@ const portfolioProjects = [
   },
   {
     id: 'uzmandil',
+    slug: 'uzmandil',
     category: 'apps global corporate',
     title: 'UzmanDil & UzmanYDS Online Eğitim & SaaS Platformu',
     domain: 'uzmandil.com',
@@ -157,6 +165,7 @@ const portfolioProjects = [
   },
   {
     id: 'seda-beslenme',
+    slug: 'seda-beslenme-merkezi',
     category: 'corporate',
     title: 'Seda Beslenme Merkezi',
     domain: 'sedabeslenmemerkezi.com',
@@ -176,6 +185,7 @@ const portfolioProjects = [
   },
   {
     id: 'tunc-teknik',
+    slug: 'tunc-teknik-servis',
     category: 'corporate',
     title: 'Tunç Teknik Servis & Güvenlik',
     domain: 'tuncteknikservis.com',
@@ -268,9 +278,10 @@ function renderPortfolioCards(filter = 'all') {
     const tagsHtml = p.tags.map(t => `<span class="project-tag">${t}</span>`).join('');
     const mockupHtml = createDualDeviceMockup(p, false);
     const liveUrl = p.liveUrl || 'https://' + p.domain;
+    const caseUrl = p.slug ? '/proje/' + p.slug : '#portfolio';
 
     return `
-      <div class="project-card reveal" data-project-id="${p.id}">
+      <div class="project-card reveal" data-project-id="${p.id}" data-case-url="${caseUrl}">
         <div class="project-img-wrap">
           ${mockupHtml}
           <div class="project-brand-badge">
@@ -294,10 +305,10 @@ function renderPortfolioCards(filter = 'all') {
                 <span>${isTr ? 'Canlı Site' : 'Live Site'}</span>
                 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
-              <span class="project-view-btn">
+              <a href="${caseUrl}" class="project-view-btn" onclick="event.stopPropagation();" title="${isTr ? 'Animasyonlu Proje Vitrinini İncele' : 'Explore Animated Case Study'}">
                 ${isTr ? 'İncele' : 'View'} 
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </span>
+              </a>
             </div>
           </div>
         </div>
@@ -305,11 +316,16 @@ function renderPortfolioCards(filter = 'all') {
     `;
   }).join('');
 
-  // Re-attach card click to modal
+  // Card click navigates directly to the animated case study showcase page
   container.querySelectorAll('.project-card').forEach(card => {
     card.addEventListener('click', () => {
-      const pid = card.getAttribute('data-project-id');
-      openProjectModal(pid);
+      const caseUrl = card.getAttribute('data-case-url');
+      if (caseUrl && caseUrl !== '#portfolio') {
+        window.location.href = caseUrl;
+      } else {
+        const pid = card.getAttribute('data-project-id');
+        openProjectModal(pid);
+      }
     });
   });
 
