@@ -24,6 +24,26 @@ const portfolioProjects = [
     tech: 'Bespoke HTML5, CSS3, Schema.org LocalBusiness, WebP Optimization'
   },
   {
+    id: 'kirsehir-emlak',
+    slug: 'kirsehir-emlak',
+    category: 'corporate apps',
+    title: 'Kırşehir Emlak — Gayrimenkul & Yatırım Platformu',
+    domain: 'emlak.eycodex.com',
+    liveUrl: 'https://emlak.eycodex.com/',
+    summaryTr: 'Konut, villa, ticari gayrimenkul ve imarlı arsa portföyü, akıllı ilan filtreleme, yapay zeka destekli değerleme ve bulut tabanlı yönetim panelli yeni nesil emlak portalı.',
+    summaryEn: 'Next-generation real estate & investment platform featuring smart property filtering, AI-assisted valuation, and cloud-backed CMS admin panel.',
+    img: 'assets/images/projects/emlak-preview.webp',
+    mobileImg: 'assets/images/projects/emlak-mobil.webp',
+    logo: 'assets/images/projects/emlak-logo.webp',
+    locationTr: 'Kırşehir, Türkiye',
+    locationEn: 'Kirsehir, Turkey',
+    tags: ['emlak.eycodex.com', 'Gayrimenkul Portalı', 'Akıllı İlan Filtre', 'Yönetim Paneli'],
+    metric: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> Yeni Nesil Emlak Portalı',
+    fullDescTr: 'Kırşehir Emlak için React 19, TypeScript, Framer Motion ve Bun sunucu mimarisiyle geliştirilen yeni nesil gayrimenkul platformu; anlık portföy filtreleme, yapay zeka destekli değerleme formu, şeffaf tapu rehberi ve Google Cloud tabanlı canlı ilan yönetim paneli sunar.',
+    fullDescEn: 'Next-gen real estate portal engineered with React 19, TypeScript, Framer Motion, and Bun server featuring live listing filters, AI valuation intake, and cloud-backed listing management.',
+    tech: 'React 19, TypeScript, Tailwind CSS, Framer Motion, Bun Server, GCS Admin CMS'
+  },
+  {
     id: 'ghm-dis',
     slug: 'ghm-dis-klinigi',
     category: 'beauty corporate',
